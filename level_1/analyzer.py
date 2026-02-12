@@ -38,3 +38,7 @@ def dict_suspicions(data):
             dict_of_suspicions_ip[line[1]] = list_of_suspicions
     return dict_of_suspicions_ip
 dict_of_suspicions = dict_suspicions(list_of_data)
+
+def filtering_the_suspicion_dict(dict_of_suspicion):
+    return {ip:dict_of_suspicion[ip] for ip in dict_of_suspicion if len(dict_of_suspicion[ip]) >= 2}
+suspicion_dict = filtering_the_suspicion_dict(dict_of_suspicions)
