@@ -13,3 +13,4 @@ list_of_bigger_than_5000 = bigger_than_5000(list_of_data)
 def large_or_normal(data):
     return [[line[1]+" LARGE"] if int(line[-1]) > 5000 else [line[1] + " NORMAL"] for line in data]
 new_list = large_or_normal(list_of_data)
+print(new_list)
